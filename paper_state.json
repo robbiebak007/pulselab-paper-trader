@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "saved_at": "2026-11-29T20:57:35.997002+00:00",
+  "saved_at": "2026-11-30T02:22:32.825788+00:00",
   "variants": {
     "stETH_15m_z3.5_180m_w200": {
-      "last_signal_ts": 1795984200,
+      "last_signal_ts": 1796004000,
       "open_trade": null,
       "closed_trades": [
         {
@@ -679,7 +679,7 @@
       ]
     },
     "INC_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1795984200,
+      "last_signal_ts": 1796004000,
       "open_trade": null,
       "closed_trades": [
         {
@@ -1535,7 +1535,7 @@
       ]
     },
     "WETH_5m_z3.0_90m_w100": {
-      "last_signal_ts": 1795984800,
+      "last_signal_ts": 1796004600,
       "open_trade": null,
       "closed_trades": [
         {
@@ -2601,7 +2601,7 @@
       ]
     },
     "HEX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1795984200,
+      "last_signal_ts": 1796004000,
       "open_trade": null,
       "closed_trades": [
         {
@@ -3377,7 +3377,7 @@
       ]
     },
     "PLSX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1795984200,
+      "last_signal_ts": 1796004000,
       "open_trade": null,
       "closed_trades": [
         {
@@ -4183,7 +4183,7 @@
       ]
     },
     "ATROPA_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1795984200,
+      "last_signal_ts": 1796002200,
       "open_trade": null,
       "closed_trades": [
         {
