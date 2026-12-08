@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "saved_at": "2026-12-08T00:36:34.457743+00:00",
+  "saved_at": "2026-12-08T11:13:33.434061+00:00",
   "variants": {
     "stETH_15m_z3.5_180m_w200": {
-      "last_signal_ts": 1796688900,
+      "last_signal_ts": 1796726700,
       "open_trade": null,
       "closed_trades": [
         {
@@ -719,7 +719,7 @@
       ]
     },
     "INC_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1796688900,
+      "last_signal_ts": 1796726700,
       "open_trade": null,
       "closed_trades": [
         {
@@ -1635,7 +1635,7 @@
       ]
     },
     "WETH_5m_z3.0_90m_w100": {
-      "last_signal_ts": 1796689200,
+      "last_signal_ts": 1796727900,
       "open_trade": null,
       "closed_trades": [
         {
@@ -2761,15 +2761,8 @@
       ]
     },
     "HEX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1796646600,
-      "open_trade": {
-        "entry_ts": 1796646600,
-        "entry_price": 0.0008169724770234549,
-        "planned_exit_ts": 1796664600,
-        "z_score": -4.011313957921251,
-        "horizon_min": 300,
-        "target_pct": 0.0
-      },
+      "last_signal_ts": 1796726700,
+      "open_trade": null,
       "closed_trades": [
         {
           "entry_ts": 1780752600,
@@ -3620,11 +3613,21 @@
           "pnl_usd": -1.904405275594563,
           "hold_minutes": 300,
           "z_score": -4.969730125890628
+        },
+        {
+          "entry_ts": 1796646600,
+          "entry_price": 0.0008169724770234549,
+          "exit_ts": 1796664600,
+          "exit_price": 0.000847025824774885,
+          "return_pct": 3.6786242617286113,
+          "pnl_usd": 1.8393121308643057,
+          "hold_minutes": 300,
+          "z_score": -4.011313957921251
         }
       ]
     },
     "PLSX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1796688900,
+      "last_signal_ts": 1796726700,
       "open_trade": null,
       "closed_trades": [
         {
@@ -4510,7 +4513,7 @@
       ]
     },
     "ATROPA_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1796688900,
+      "last_signal_ts": 1796726700,
       "open_trade": null,
       "closed_trades": [
         {
@@ -5352,7 +5355,7 @@
       ]
     },
     "SCADA_15m_z3.5_180m_w100_test": {
-      "last_signal_ts": 1796652900,
+      "last_signal_ts": 1796689800,
       "open_trade": null,
       "closed_trades": [
         {
