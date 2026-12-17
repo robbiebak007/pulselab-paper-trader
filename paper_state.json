@@ -1,17 +1,10 @@
 {
   "version": 1,
-  "saved_at": "2026-12-16T18:26:12.562390+00:00",
+  "saved_at": "2026-12-17T00:26:28.506938+00:00",
   "variants": {
     "stETH_15m_z3.5_180m_w200": {
-      "last_signal_ts": 1797444000,
-      "open_trade": {
-        "entry_ts": 1797444000,
-        "entry_price": 0.0012465363529318798,
-        "planned_exit_ts": 1797462000,
-        "z_score": -3.7890307182893106,
-        "horizon_min": 300,
-        "target_pct": 0.0
-      },
+      "last_signal_ts": 1797465600,
+      "open_trade": null,
       "closed_trades": [
         {
           "entry_ts": 1780618500,
@@ -742,19 +735,22 @@
           "pnl_usd": 5.0262794280690395,
           "hold_minutes": 300,
           "z_score": -4.457766313355789
+        },
+        {
+          "entry_ts": 1797444000,
+          "entry_price": 0.0012465363529318798,
+          "exit_ts": 1797462000,
+          "exit_price": 0.0012631362237619699,
+          "return_pct": 1.3316796410346814,
+          "pnl_usd": 0.6658398205173407,
+          "hold_minutes": 300,
+          "z_score": -3.7890307182893106
         }
       ]
     },
     "INC_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1797434100,
-      "open_trade": {
-        "entry_ts": 1797434100,
-        "entry_price": 0.192459168424191,
-        "planned_exit_ts": 1797452100,
-        "z_score": -4.247251782339858,
-        "horizon_min": 300,
-        "target_pct": 0.0
-      },
+      "last_signal_ts": 1797465600,
+      "open_trade": null,
       "closed_trades": [
         {
           "entry_ts": 1780668900,
@@ -1705,19 +1701,22 @@
           "pnl_usd": -1.231087747446865,
           "hold_minutes": 300,
           "z_score": -4.391234543958874
+        },
+        {
+          "entry_ts": 1797434100,
+          "entry_price": 0.192459168424191,
+          "exit_ts": 1797452100,
+          "exit_price": 0.19328120290671297,
+          "return_pct": 0.4271214976415959,
+          "pnl_usd": 0.21356074882079795,
+          "hold_minutes": 300,
+          "z_score": -4.247251782339858
         }
       ]
     },
     "WETH_5m_z3.0_90m_w100": {
-      "last_signal_ts": 1797444000,
-      "open_trade": {
-        "entry_ts": 1797444000,
-        "entry_price": 1302.77881096882,
-        "planned_exit_ts": 1797449400,
-        "z_score": -3.5874765224086924,
-        "horizon_min": 90,
-        "target_pct": 2.0
-      },
+      "last_signal_ts": 1797466800,
+      "open_trade": null,
       "closed_trades": [
         {
           "entry_ts": 1780261800,
@@ -2908,16 +2907,26 @@
           "pnl_usd": 0.32265408427863435,
           "hold_minutes": 90,
           "z_score": -3.101434091091821
+        },
+        {
+          "entry_ts": 1797444000,
+          "entry_price": 1302.77881096882,
+          "exit_ts": 1797446700,
+          "exit_price": 1328.8343871881964,
+          "return_pct": 2.0,
+          "pnl_usd": 1.0,
+          "hold_minutes": 45,
+          "z_score": -3.5874765224086924
         }
       ]
     },
     "HEX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1797426900,
+      "last_signal_ts": 1797434100,
       "open_trade": {
-        "entry_ts": 1797426900,
-        "entry_price": 0.0009734577837436909,
-        "planned_exit_ts": 1797444900,
-        "z_score": -4.038128881485527,
+        "entry_ts": 1797434100,
+        "entry_price": 0.0009410654944299429,
+        "planned_exit_ts": 1797452100,
+        "z_score": -5.199239667264736,
         "horizon_min": 300,
         "target_pct": 0.0
       },
@@ -3821,19 +3830,22 @@
           "pnl_usd": -1.8466314401060204,
           "hold_minutes": 315,
           "z_score": -6.834691394954923
+        },
+        {
+          "entry_ts": 1797426900,
+          "entry_price": 0.0009734577837436909,
+          "exit_ts": 1797445800,
+          "exit_price": 0.000928267588441986,
+          "return_pct": -4.642234728239983,
+          "pnl_usd": -2.3211173641199916,
+          "hold_minutes": 315,
+          "z_score": -4.038128881485527
         }
       ]
     },
     "PLSX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1797435000,
-      "open_trade": {
-        "entry_ts": 1797435000,
-        "entry_price": 2.9467644896402296e-06,
-        "planned_exit_ts": 1797453000,
-        "z_score": -3.55363043236617,
-        "horizon_min": 300,
-        "target_pct": 0.0
-      },
+      "last_signal_ts": 1797465600,
+      "open_trade": null,
       "closed_trades": [
         {
           "entry_ts": 1780685100,
@@ -4724,19 +4736,22 @@
           "pnl_usd": -1.7103676606140712,
           "hold_minutes": 315,
           "z_score": -5.535069961671108
+        },
+        {
+          "entry_ts": 1797435000,
+          "entry_price": 2.9467644896402296e-06,
+          "exit_ts": 1797453000,
+          "exit_price": 2.9660876966740096e-06,
+          "return_pct": 0.6557431753271618,
+          "pnl_usd": 0.3278715876635809,
+          "hold_minutes": 300,
+          "z_score": -3.55363043236617
         }
       ]
     },
     "ATROPA_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1797435900,
-      "open_trade": {
-        "entry_ts": 1797435900,
-        "entry_price": 0.025284172643756597,
-        "planned_exit_ts": 1797453900,
-        "z_score": -4.408346159634683,
-        "horizon_min": 300,
-        "target_pct": 0.0
-      },
+      "last_signal_ts": 1797465600,
+      "open_trade": null,
       "closed_trades": [
         {
           "entry_ts": 1780362000,
@@ -5567,6 +5582,16 @@
           "pnl_usd": -0.513073411004234,
           "hold_minutes": 315,
           "z_score": -3.9307829397033
+        },
+        {
+          "entry_ts": 1797435900,
+          "entry_price": 0.025284172643756597,
+          "exit_ts": 1797455700,
+          "exit_price": 0.025740075267589098,
+          "return_pct": 1.8031146609223787,
+          "pnl_usd": 0.9015573304611894,
+          "hold_minutes": 330,
+          "z_score": -4.408346159634683
         }
       ]
     },
@@ -5597,7 +5622,7 @@
       ]
     },
     "SCADA_15m_z3.5_180m_w100_test": {
-      "last_signal_ts": 1797440400,
+      "last_signal_ts": 1797446700,
       "open_trade": null,
       "closed_trades": [
         {
