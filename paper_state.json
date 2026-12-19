@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "saved_at": "2026-12-19T20:01:35.360718+00:00",
+  "saved_at": "2026-12-19T22:52:33.474213+00:00",
   "variants": {
     "stETH_15m_z3.5_180m_w200": {
-      "last_signal_ts": 1797709500,
+      "last_signal_ts": 1797718500,
       "open_trade": null,
       "closed_trades": [
         {
@@ -749,7 +749,7 @@
       ]
     },
     "INC_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1797709500,
+      "last_signal_ts": 1797719400,
       "open_trade": null,
       "closed_trades": [
         {
@@ -1715,15 +1715,8 @@
       ]
     },
     "WETH_5m_z3.0_90m_w100": {
-      "last_signal_ts": 1797701100,
-      "open_trade": {
-        "entry_ts": 1797701100,
-        "entry_price": 1538.7143333550098,
-        "planned_exit_ts": 1797706500,
-        "z_score": -3.0459967688500846,
-        "horizon_min": 90,
-        "target_pct": 2.0
-      },
+      "last_signal_ts": 1797720000,
+      "open_trade": null,
       "closed_trades": [
         {
           "entry_ts": 1780261800,
@@ -2924,11 +2917,21 @@
           "pnl_usd": 1.0,
           "hold_minutes": 45,
           "z_score": -3.5874765224086924
+        },
+        {
+          "entry_ts": 1797701100,
+          "entry_price": 1538.7143333550098,
+          "exit_ts": 1797706500,
+          "exit_price": 1538.86367430191,
+          "return_pct": 0.009705566761992012,
+          "pnl_usd": 0.004852783380996006,
+          "hold_minutes": 90,
+          "z_score": -3.0459967688500846
         }
       ]
     },
     "HEX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1797709500,
+      "last_signal_ts": 1797719400,
       "open_trade": null,
       "closed_trades": [
         {
@@ -3854,7 +3857,7 @@
       ]
     },
     "PLSX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1797709500,
+      "last_signal_ts": 1797719400,
       "open_trade": null,
       "closed_trades": [
         {
@@ -4770,7 +4773,7 @@
       ]
     },
     "ATROPA_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1797708600,
+      "last_signal_ts": 1797719400,
       "open_trade": null,
       "closed_trades": [
         {
