@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "saved_at": "2026-12-28T02:58:23.002877+00:00",
+  "saved_at": "2026-12-28T10:33:37.137188+00:00",
   "variants": {
     "stETH_15m_z3.5_180m_w200": {
-      "last_signal_ts": 1798425000,
+      "last_signal_ts": 1798452900,
       "open_trade": null,
       "closed_trades": [
         {
@@ -859,15 +859,8 @@
       ]
     },
     "INC_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1798415100,
-      "open_trade": {
-        "entry_ts": 1798415100,
-        "entry_price": 0.203734526937333,
-        "planned_exit_ts": 1798433100,
-        "z_score": -5.608745977447093,
-        "horizon_min": 300,
-        "target_pct": 0.0
-      },
+      "last_signal_ts": 1798452000,
+      "open_trade": null,
       "closed_trades": [
         {
           "entry_ts": 1780668900,
@@ -1848,11 +1841,21 @@
           "pnl_usd": 0.09375237916846993,
           "hold_minutes": 300,
           "z_score": -4.881955967534276
+        },
+        {
+          "entry_ts": 1798415100,
+          "entry_price": 0.203734526937333,
+          "exit_ts": 1798433100,
+          "exit_price": 0.19962462070976297,
+          "return_pct": -2.0172850863094927,
+          "pnl_usd": -1.0086425431547463,
+          "hold_minutes": 300,
+          "z_score": -5.608745977447093
         }
       ]
     },
     "WETH_5m_z3.0_90m_w100": {
-      "last_signal_ts": 1798426200,
+      "last_signal_ts": 1798453500,
       "open_trade": null,
       "closed_trades": [
         {
@@ -3088,7 +3091,7 @@
       ]
     },
     "HEX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1798425000,
+      "last_signal_ts": 1798452900,
       "open_trade": null,
       "closed_trades": [
         {
@@ -4044,15 +4047,8 @@
       ]
     },
     "PLSX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1798415100,
-      "open_trade": {
-        "entry_ts": 1798415100,
-        "entry_price": 3.11079323121492e-06,
-        "planned_exit_ts": 1798433100,
-        "z_score": -6.429509454301235,
-        "horizon_min": 300,
-        "target_pct": 0.0
-      },
+      "last_signal_ts": 1798452900,
+      "open_trade": null,
       "closed_trades": [
         {
           "entry_ts": 1780685100,
@@ -5003,19 +4999,22 @@
           "pnl_usd": 1.1144333737608643,
           "hold_minutes": 300,
           "z_score": -4.915730107487984
+        },
+        {
+          "entry_ts": 1798415100,
+          "entry_price": 3.11079323121492e-06,
+          "exit_ts": 1798434900,
+          "exit_price": 3.1030871984973798e-06,
+          "return_pct": -0.2477192196580181,
+          "pnl_usd": -0.12385960982900905,
+          "hold_minutes": 330,
+          "z_score": -6.429509454301235
         }
       ]
     },
     "ATROPA_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1798415100,
-      "open_trade": {
-        "entry_ts": 1798415100,
-        "entry_price": 0.027047189931143797,
-        "planned_exit_ts": 1798433100,
-        "z_score": -6.36937179572026,
-        "horizon_min": 300,
-        "target_pct": 0.0
-      },
+      "last_signal_ts": 1798452900,
+      "open_trade": null,
       "closed_trades": [
         {
           "entry_ts": 1780362000,
@@ -5866,6 +5865,16 @@
           "pnl_usd": -0.35799436807106993,
           "hold_minutes": 300,
           "z_score": -4.686150555365554
+        },
+        {
+          "entry_ts": 1798415100,
+          "entry_price": 0.027047189931143797,
+          "exit_ts": 1798442100,
+          "exit_price": 0.026788235184344696,
+          "return_pct": -0.9574183028194143,
+          "pnl_usd": -0.47870915140970716,
+          "hold_minutes": 450,
+          "z_score": -6.36937179572026
         }
       ]
     },
@@ -5896,8 +5905,15 @@
       ]
     },
     "SCADA_15m_z3.5_180m_w100_test": {
-      "last_signal_ts": 1798408800,
-      "open_trade": null,
+      "last_signal_ts": 1798415100,
+      "open_trade": {
+        "entry_ts": 1798415100,
+        "entry_price": 0.000426932112531095,
+        "planned_exit_ts": 1798425900,
+        "z_score": -3.8675581845519433,
+        "horizon_min": 180,
+        "target_pct": 0.0
+      },
       "closed_trades": [
         {
           "entry_ts": 1782906300,
