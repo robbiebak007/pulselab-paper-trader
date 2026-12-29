@@ -1,17 +1,10 @@
 {
   "version": 1,
-  "saved_at": "2026-12-29T03:36:36.870746+00:00",
+  "saved_at": "2026-12-29T11:34:27.881698+00:00",
   "variants": {
     "stETH_15m_z3.5_180m_w200": {
-      "last_signal_ts": 1798464600,
-      "open_trade": {
-        "entry_ts": 1798464600,
-        "entry_price": 0.0008008351616285869,
-        "planned_exit_ts": 1798482600,
-        "z_score": -5.9958729398007025,
-        "horizon_min": 300,
-        "target_pct": 0.0
-      },
+      "last_signal_ts": 1798542900,
+      "open_trade": null,
       "closed_trades": [
         {
           "entry_ts": 1780618500,
@@ -872,11 +865,21 @@
           "pnl_usd": 8.294033003027677,
           "hold_minutes": 300,
           "z_score": -9.709644006007158
+        },
+        {
+          "entry_ts": 1798464600,
+          "entry_price": 0.0008008351616285869,
+          "exit_ts": 1798482600,
+          "exit_price": 0.00102371907746996,
+          "return_pct": 27.831434797157744,
+          "pnl_usd": 13.915717398578872,
+          "hold_minutes": 300,
+          "z_score": -5.9958729398007025
         }
       ]
     },
     "INC_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1798514100,
+      "last_signal_ts": 1798542900,
       "open_trade": null,
       "closed_trades": [
         {
@@ -1872,7 +1875,7 @@
       ]
     },
     "WETH_5m_z3.0_90m_w100": {
-      "last_signal_ts": 1798515000,
+      "last_signal_ts": 1798543200,
       "open_trade": null,
       "closed_trades": [
         {
@@ -3108,7 +3111,7 @@
       ]
     },
     "HEX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1798514100,
+      "last_signal_ts": 1798542900,
       "open_trade": null,
       "closed_trades": [
         {
@@ -4064,7 +4067,7 @@
       ]
     },
     "PLSX_15m_z3.5_120m_w100": {
-      "last_signal_ts": 1798513200,
+      "last_signal_ts": 1798542900,
       "open_trade": null,
       "closed_trades": [
         {
@@ -5030,7 +5033,7 @@
       ]
     },
     "ATROPA_15m_z3.5_180m_w100": {
-      "last_signal_ts": 1798514100,
+      "last_signal_ts": 1798542900,
       "open_trade": null,
       "closed_trades": [
         {
